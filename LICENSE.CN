@@ -1,5 +1,5 @@
 OH IT'S HiBer'S SHIT 私有许可证（OIHS）
-版本 1.1 — 2026年12月16日
+版本 1.2 — 2026年12月16日
 
 版权所有 (C) 2026 HiBer2007 <https://github.com/HiBer2007>
 保留所有权利。
@@ -57,7 +57,7 @@ JSON、CSV 及其他非代码数据文件。
 授予相关权利的许可证。生产衍生许可证须具备第 5.6 条所述的明确许可。
 
 1.7 “衍生协议”指经所有者指定、就特定材料修改或补充 OIHS 的协议。
-OIHS-DUMFC 版本 1.1（“DON'T USE MY FUCKING CODE”）是一项衍生协议。
+OIHS-DUMFC 版本 1.2（“DON'T USE MY FUCKING CODE”）是一项衍生协议。
 
 1.8 “演绎作品”指取用了作品或其实质性部分的受保护表达，并予以重述、
 转化或改编的作品，包括修改、翻译和移植。该术语以实际取用受保护表达为
@@ -275,8 +275,8 @@ Fork 是允许的，且不构成再分发。本条不授权超出第 2.3 条允�
 
 5.3 贡献；OIHS-CLA。
 
-(a) 贡献受 OIHS 贡献者许可协议（“OIHS-CLA”，文件：OH IT'S HiBer'S SHIT -
-CONTRIBUTOR LICENSE AGREEMENT.TXT，版本 1.1 或更高）管辖。除非贡献者已
+(a) 贡献受 OIHS 贡献者许可协议（“OIHS-CLA”，版本 1.2 或更高，由所有者另行
+签发的独立协议）管辖。除非贡献者已
 接受 OIHS-CLA，否则不得提交或接受任何贡献。贡献的所有权和许可依 OIHS-CLA
 处理；除经 OIHS-CLA 外，本许可证不就贡献授予任何权利。
 
@@ -309,7 +309,7 @@ UAL 必须按第 2.5(e) 条的要求载明哪些衍生协议管辖被许可材�
 6.1 第三方材料。作品可能包含或依赖第三方软件、文档或其他材料。该等材料
 仍受其各自许可证管辖。本许可证不授予对任何第三方材料的权利，也不改变其
 条款。如文件带有其自身的许可声明，则该声明管辖该文件，您必须遵守该声明。
-所有者可通过 THIRD-PARTY-NOTICES 文件、范围清单或软件物料清单，标明不受
+所有者可通过第三方声明文件、范围清单或软件物料清单，标明不受
 本许可证管辖的材料（包括第三方材料）。本许可证不限制您就实际以 LGPLv3 或
 CC BY-NC-ND 3.0 等条款许可的材料所享有的任何权利。
 
@@ -358,8 +358,8 @@ CC BY-NC-ND 3.0 等条款许可的材料所享有的任何权利。
 （就贡献而言）及任何书面 UAL 共同构成您与所有者就作品达成的完整协议，并
 取代此前或同期就作品达成的所有谅解。效力层级依次为：(1) 书面 UAL，但仅
 就其明确授予的权利；(2) 每一适用衍生协议，但仅适用于其管辖的材料；
-(3) 本许可证；(4) LICENSE 总声明；且在任何情形下，英文文本均优先于中文
-译本。本许可证仅可通过所有者签署的书面文件修改。除非所有者书面同意，您
+(3) 本许可证；且在任何情形下，英文文本均优先于中文译本。本许可证仅可
+通过所有者签署的书面文件修改。除非所有者书面同意，您
 提出的任何条款均不适用。
 
 6.8 与 LGPLv3 和 CC BY-NC-ND 3.0 的关系。OIHS 是一项独立许可证。其代码
@@ -371,9 +371,8 @@ CC BY-NC-ND 3.0 等条款许可的材料所享有的任何权利。
 项下的任何权利。如所有者另行以其他许可证许可作品的任何部分，则该其他
 许可证管辖其项下授予的权利。
 
-6.9 语言。本许可证以英文和中文作出。英文文本（OH IT'S HiBer'S SHIT.TXT）
-为正式文本；如中英文有任何冲突或不一致，以英文文本为准。中文译本
-（OH IT'S HiBer'S SHIT.CN.TXT）仅为方便提供。
+6.9 语言。本许可证以英文和中文作出。本许可证的英文文本为正式文本；如中
+英文有任何冲突或不一致，以英文文本为准。中文译本仅为方便提供。
 
 6.10 许可证版本。作品中载明的本许可证版本适用于该作品。所有者可发布本
 许可证的新版本，但除非该作品明确表示适用新版本，否则新版本不溯及适用于
@@ -393,37 +392,42 @@ CC BY-NC-ND 3.0 等条款许可的材料所享有的任何权利。
 
 7. 如何应用
 
-要将 OIHS 应用于项目：在项目根目录保留 LICENSE 总声明（ALL RIGHTS
-RESERVED）及 OIHS 文件；在每个文件中加入下述适用声明；明确指定受衍生协议
-管辖的材料；并在任何不属本许可证允许的使用之前，向每位被许可方签发单独的
-书面 OIHS-UAL。
+要将 OIHS 应用于项目：将本许可证的英文原文完整未修改地复制到项目的
+LICENSE 文件，并将中文译本完整未修改地复制到项目的 LICENSE.CN 文件；在
+每个文件中加入下述适用声明；明确指定受衍生协议管辖的材料；并在任何不属
+本许可证允许的使用之前，向每位被许可方签发单独的书面 OIHS-UAL。
+
+独立发行。本许可证自成一体。所有者允许完整、未修改地复制和分发本许可证
+文本及其中文译本，无论单独发行还是随应用它的项目一并分发，均无需另行取
+得 UAL；该等复制不构成修改，本身也不构成接受本许可证。本文本无需任何
+其他文件或文档随附。
 
 衍生协议的指定。衍生协议（如 OIHS-DUMFC）仅适用于所有者已明确指定受其
-管辖的材料，指定方式为文件内或其附近的显著声明——例如文件头声明、范围
-清单（如 LICENSE-SCOPE.md）或仓库根目录中的说明。未经明确指定受衍生协议
-管辖的材料，适用 OIHS。指定的变更仅对变更后发布的作品版本生效。
+管辖的材料，指定方式为文件内或其附近的显著声明——例如文件头声明或仓库
+根目录中的说明。未经明确指定受衍生协议管辖的材料，适用 OIHS。指定的变更
+仅对变更后发布的作品版本生效。
 
 代码声明：
 
 Copyright (C) 2026 HiBer2007.
 All rights reserved.
 This file is part of <PROJECT> and is governed by the
-OH IT'S HiBer'S SHIT Private License (OIHS), Version 1.1.
+OH IT'S HiBer'S SHIT Private License (OIHS), Version 1.2.
 No public use is granted. Officially distributed binaries may be used
 for non-commercial purposes only; all other use requires a written
 OIHS-UAL.
-See LICENSE, OH IT'S HiBer'S SHIT.TXT, and the applicable UAL.
-SPDX-License-Identifier: LicenseRef-OIHS-1.1
+See this License and the applicable UAL.
+SPDX-License-Identifier: LicenseRef-OIHS-1.2
 
 文档与数据声明：
 
 Copyright (C) 2026 HiBer2007.
 All rights reserved.
 This material is part of <PROJECT> and is governed by the
-OH IT'S HiBer'S SHIT Private License (OIHS), Version 1.1.
+OH IT'S HiBer'S SHIT Private License (OIHS), Version 1.2.
 No public use is granted. Use requires a separate written OIHS-UAL.
-See LICENSE, OH IT'S HiBer'S SHIT.TXT, and the applicable UAL.
-SPDX-License-Identifier: LicenseRef-OIHS-1.1
+See this License and the applicable UAL.
+SPDX-License-Identifier: LicenseRef-OIHS-1.2
 
 OIHS-DUMFC 代码声明（仅用于经明确指定适用 OIHS-DUMFC 的代码）：
 
@@ -431,13 +435,12 @@ Copyright (C) 2026 HiBer2007.
 All rights reserved.
 This file is part of <PROJECT> and is expressly designated as governed by
 OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE (OIHS-DUMFC),
-Version 1.1, a Derivative Protocol of OIHS Version 1.1.
+Version 1.2, a Derivative Protocol of OIHS Version 1.2.
 Review only. No citation, copying, modification, or use of this code
 is permitted, except for Contributions under OIHS-DUMFC Section 2.8.
 Officially distributed binaries may be used for non-commercial
-purposes only. See LICENSE and OH IT'S HiBer'S SHIT - DON'T USE MY
-FUCKING CODE.TXT.
-SPDX-License-Identifier: LicenseRef-OIHS-DUMFC-1.1
+purposes only. See this License and the applicable UAL.
+SPDX-License-Identifier: LicenseRef-OIHS-DUMFC-1.2
 
 商业或其他许可事宜，请通过 https://github.com/HiBer2007 联系所有者。
 

@@ -1,5 +1,5 @@
 OH IT'S HiBer'S SHIT PRIVATE LICENSE (OIHS)
-Version 1.1 — 16 December 2026
+Version 1.2 — 16 December 2026
 
 Copyright (C) 2026 HiBer2007 <https://github.com/HiBer2007>
 All rights reserved.
@@ -78,7 +78,7 @@ express permission described in Section 5.6.
 
 1.7 "Derivative Protocol" means a protocol that the Owner has designated as
 modifying or supplementing OIHS for specified material. OIHS-DUMFC Version
-1.1 ("DON'T USE MY FUCKING CODE") is a Derivative Protocol.
+1.2 ("DON'T USE MY FUCKING CODE") is a Derivative Protocol.
 
 1.8 "Derivative Work" means any work in which protected expression of the
 Work, or of a substantial part of it, has been taken and recast, transformed,
@@ -390,8 +390,8 @@ a UAL or other express permission under this License.
 5.3 Contributions; OIHS-CLA.
 
 (a) Contributions are governed by the OIHS Contributor License Agreement
-("OIHS-CLA", file: OH IT'S HiBer'S SHIT - CONTRIBUTOR LICENSE AGREEMENT.TXT,
-Version 1.1 or later). No Contribution may be submitted or accepted unless
+("OIHS-CLA", Version 1.2 or later), a separate agreement issued by the Owner.
+No Contribution may be submitted or accepted unless
 the Contributor has accepted the OIHS-CLA. The ownership and licensing of
 Contributions are governed by the OIHS-CLA; nothing in this License grants
 rights in a Contribution except through the OIHS-CLA.
@@ -441,7 +441,7 @@ governed by their own licenses. This License grants no rights in, and does
 not alter the terms of, any third-party material. If a file carries its own
 license notice, that notice controls for that file, and You must comply with
 it. The Owner may identify materials excluded from this License — including
-third-party materials — through a THIRD-PARTY-NOTICES file, a scope manifest,
+third-party materials — through a notices file, a scope manifest,
 or a software bill of materials. Nothing in this License limits any rights
 You may have under a third-party license, including LGPLv3 or CC BY-NC-ND
 3.0, for materials actually licensed under those terms.
@@ -512,9 +512,9 @@ written UAL together constitute the entire agreement between You and the
 Owner concerning the Work, and they supersede all prior or contemporaneous
 understandings concerning it. Order of precedence: (1) a written UAL, but
 only as to the rights it expressly grants; (2) each applicable Derivative
-Protocol, but only for the material it covers; (3) this License; (4) the
-LICENSE umbrella notice; and, in every case, the English texts prevail over
-the Chinese translations. This License may be amended only in a written
+Protocol, but only for the material it covers; (3) this License; and, in
+every case, the English texts prevail over the Chinese translations. This
+License may be amended only in a written
 instrument signed by the Owner. No terms proposed by You apply unless
 agreed in writing by the Owner.
 
@@ -531,10 +531,9 @@ separately licenses any part of the Work under another license, that other
 license governs the rights granted under it.
 
 6.9 Language. This License is executed in English and Chinese. The English
-text (OH IT'S HiBer'S SHIT.TXT) is the official text and prevails over the
-Chinese translation (OH IT'S HiBer'S SHIT.CN.TXT) in the event of any
-conflict or inconsistency. The Chinese translation is provided for
-convenience only.
+text of this License is the official text and prevails over the Chinese
+translation in the event of any conflict or inconsistency. The Chinese
+translation is provided for convenience only.
 
 6.10 License Versions. The version of this License stated in the Work
 applies to that Work. The Owner may publish new versions of this License,
@@ -563,42 +562,49 @@ habitual residence grants You, where that law applies to the dispute.
 
 7. HOW TO APPLY
 
-To apply OIHS to a project: keep the LICENSE umbrella notice (ALL RIGHTS
-RESERVED) and the OIHS documents at the root of the project; include the
-applicable notice below in every file; expressly designate any material
-governed by a Derivative Protocol; and issue a separate written OIHS-UAL to
-each Licensee before any use not permitted by this License.
+To apply OIHS to a project: copy the unmodified English text of this
+License into the project's LICENSE file and the unmodified Chinese
+translation into the project's LICENSE.CN file; include the applicable
+notice below in every file; expressly designate any material governed by a
+Derivative Protocol; and issue a separate written OIHS-UAL to each
+Licensee before any use not permitted by this License.
+
+Standalone text. This License is self-contained. The Owner permits the
+verbatim, unmodified copying and distribution of this License text and its
+Chinese translation, whether by itself or together with any project that
+applies it, without a separate UAL; such copying is not a Modification and
+does not, by itself, constitute acceptance of this License. No other file
+or document is required to accompany this text.
 
 Designation of Derivative Protocols. A Derivative Protocol (such as
 OIHS-DUMFC) applies only to material that the Owner has expressly
 designated under it, by a prominent notice in or near the files — for
-example, a file-header notice, a scope manifest (such as
-LICENSE-SCOPE.md), or a statement in the root of the repository. Material
-not expressly designated under a Derivative Protocol is governed by OIHS.
-A change in designation takes effect only for versions of the Work
-published after the change.
+example, a file-header notice or a statement in the root of the
+repository. Material not expressly designated under a Derivative Protocol
+is governed by OIHS. A change in designation takes effect only for
+versions of the Work published after the change.
 
 Code notice:
 
 Copyright (C) 2026 HiBer2007.
 All rights reserved.
 This file is part of <PROJECT> and is governed by the
-OH IT'S HiBer'S SHIT Private License (OIHS), Version 1.1.
+OH IT'S HiBer'S SHIT Private License (OIHS), Version 1.2.
 No public use is granted. Officially distributed binaries may be used
 for non-commercial purposes only; all other use requires a written
 OIHS-UAL.
-See LICENSE, OH IT'S HiBer'S SHIT.TXT, and the applicable UAL.
-SPDX-License-Identifier: LicenseRef-OIHS-1.1
+See this License and the applicable UAL.
+SPDX-License-Identifier: LicenseRef-OIHS-1.2
 
 Documentation and Data notice:
 
 Copyright (C) 2026 HiBer2007.
 All rights reserved.
 This material is part of <PROJECT> and is governed by the
-OH IT'S HiBer'S SHIT Private License (OIHS), Version 1.1.
+OH IT'S HiBer'S SHIT Private License (OIHS), Version 1.2.
 No public use is granted. Use requires a separate written OIHS-UAL.
-See LICENSE, OH IT'S HiBer'S SHIT.TXT, and the applicable UAL.
-SPDX-License-Identifier: LicenseRef-OIHS-1.1
+See this License and the applicable UAL.
+SPDX-License-Identifier: LicenseRef-OIHS-1.2
 
 OIHS-DUMFC Code notice (only for Code expressly designated as OIHS-DUMFC):
 
@@ -606,13 +612,12 @@ Copyright (C) 2026 HiBer2007.
 All rights reserved.
 This file is part of <PROJECT> and is expressly designated as governed by
 OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE (OIHS-DUMFC),
-Version 1.1, a Derivative Protocol of OIHS Version 1.1.
+Version 1.2, a Derivative Protocol of OIHS Version 1.2.
 Review only. No citation, copying, modification, or use of this code
 is permitted, except for Contributions under OIHS-DUMFC Section 2.8.
 Officially distributed binaries may be used for non-commercial
-purposes only. See LICENSE and OH IT'S HiBer'S SHIT - DON'T USE MY
-FUCKING CODE.TXT.
-SPDX-License-Identifier: LicenseRef-OIHS-DUMFC-1.1
+purposes only. See this License and the applicable UAL.
+SPDX-License-Identifier: LicenseRef-OIHS-DUMFC-1.2
 
 For commercial or other licensing inquiries, contact the Owner through
 https://github.com/HiBer2007.
