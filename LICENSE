@@ -1,5 +1,5 @@
-OH IT'S HiBer'S SHIT PRIVATE LICENSE (OIHS)
-Version 1.2 — 16 December 2026
+OH IT'S HiBer'S SHIT LIMITED OPEN-SOURCE LICENSE (OIHS)
+Version 1.3 — 19 December 2026
 
 Copyright (C) 2026 HiBer2007 <https://github.com/HiBer2007>
 All rights reserved.
@@ -8,11 +8,13 @@ PREAMBLE
 
 This License governs the Code, Documentation, Data, and any other materials
 that the Owner makes available under the OIHS name (collectively, the "Work").
-OIHS is a private, source-available licensing framework. It is not an
-open-source license, it is not approved by the Open Source Initiative, and it
-is not offered to the public. Except as expressly provided in this License,
-in an applicable Derivative Protocol, or in a written UAL, no rights in or to
-the Work are granted, and all rights are reserved by the Owner.
+OIHS is a limited open-source license: the Work is publicly available, and the
+Owner grants the public the limited, conditional rights stated in this
+License to use the Work. The OIHS license documents themselves are
+proprietary works of the Owner and are not licensed as open source; they may,
+however, be copied verbatim under Section 7. All rights not expressly granted
+by this License, an applicable Derivative Protocol, or a written UAL are
+reserved by the Owner.
 
 OIHS borrows part of its structure from the GNU Lesser General Public License
 version 3 (LGPLv3) for Code and from the Creative Commons
@@ -32,18 +34,20 @@ reserves, You thereby accept this License, every Derivative Protocol that
 applies to the material You use, and the obligation to comply with their
 terms. If You do not accept these terms, You must not engage in actual use.
 
-Private license. The Work is not licensed to the public. Any use of the Work
-is prohibited unless it is (a) the limited review access permitted by
-Section 2.3, (b) the Non-Commercial Use of officially distributed Binary
-Distribution Files permitted by Section 3.7, (c) a use expressly permitted
-by an applicable Derivative Protocol, or (d) a use expressly granted to a
-Licensee by a valid written UAL.
+Limited open-source grant. The Work is licensed to the public on the terms
+stated in this License. Subject to those terms, You may make Non-Commercial
+Use of the Work and exercise the other rights expressly granted by this
+License or an applicable Derivative Protocol. Commercial Use, Redistribution,
+and any other use not expressly granted require a valid written OIHS-UAL
+issued by the Owner. All rights not expressly granted are reserved by the
+Owner.
 
 1. DEFINITIONS
 
 1.1 "Attribution Notice" means a clear and legible notice that includes:
-(a) the name of the Work and the title "OH IT'S HiBer'S SHIT Private License
-(OIHS)"; (b) the copyright notice "Copyright (C) 2026 HiBer2007"; (c) the
+(a) the name of the Work and the title "OH IT'S HiBer'S SHIT Limited
+Open-Source License (OIHS)"; (b) the copyright notice "Copyright (C) 2026
+HiBer2007"; (c) the
 original source of the Work, including the repository URL and, where
 available, the file path and the version or commit identifier; and (d) a copy
 of, or a link to, this License in its English official text.
@@ -77,8 +81,7 @@ or other licensed material. Producing a Derivative License requires the
 express permission described in Section 5.6.
 
 1.7 "Derivative Protocol" means a protocol that the Owner has designated as
-modifying or supplementing OIHS for specified material. OIHS-DUMFC Version
-1.2 ("DON'T USE MY FUCKING CODE") is a Derivative Protocol.
+modifying or supplementing OIHS for specified material. OIHS-DUMFC Version 1.3 ("DON'T USE MY FUCKING CODE") is a Derivative Protocol.
 
 1.8 "Derivative Work" means any work in which protected expression of the
 Work, or of a substantial part of it, has been taken and recast, transformed,
@@ -110,18 +113,14 @@ are completed in the signed instrument.
 the hosting service's fork function (for example, the "Fork" function on
 GitHub), provided that the copy retains the original repository as its
 upstream or prominently links to it and retains the Attribution Notice. A
-Permitted Fork does not, by itself, grant any right to modify the Work,
-except as provided in Section 5.3(c), nor any right to use the Work beyond
-the review access of Section 2.3, the Binary Distribution File use of
-Section 3.7, and the rights granted by a UAL or an applicable Derivative
-Protocol.
+Permitted Fork is not Redistribution. A Permitted Fork does not, by itself,
+grant any right to modify the Work except as provided in Section 5.3(c), or
+any right beyond the rights expressly granted by this License, an applicable
+Derivative Protocol, or a UAL.
 
-1.14 "Public Use" means any use, reproduction, modification, distribution,
-or other exploitation of the Work by, or making the Work available to, a
-person who is neither the Owner nor a Licensee, except as expressly permitted
-by a UAL, by an applicable Derivative Protocol, or by Section 3.7. A
-Permitted Fork, and the review access permitted by Section 2.3, are not
-Public Use.
+1.14 "Limited Open-Source Rights" means the conditional rights granted to the
+public by Section 2.1 and the applicable Code, Documentation, and Data terms
+of this License, as limited by any applicable Derivative Protocol.
 
 1.15 "Redistribute" or "Redistribution" means to directly and publicly
 distribute the Work, or any copy or Derivative Work of it, to any third
@@ -134,7 +133,8 @@ internal copy of the Work. A Permitted Fork is not Redistribution.
 the repository in which the Work is maintained; initially, HiBer2007.
 
 1.17 "UAL" means a Using Allowed License, a separate written license issued
-by the Owner under Section 2.5 granting specified rights to use the Work.
+by the Owner under Section 2.5 granting additional rights to use the Work
+beyond those granted by this License.
 
 1.18 "Work" means the Code, Documentation, Data, and any other materials
 made available by the Owner under this License.
@@ -152,16 +152,24 @@ excluding source code and files that are primarily source code.
 1.21 "Non-Commercial Use" means any use of the Work that is not Commercial
 Use.
 
-2. PRIVATE LICENSE, ACCEPTANCE, AND UAL
+2. LIMITED OPEN-SOURCE LICENSE, ACCEPTANCE, AND UAL
 
-2.1 No Public Use. OIHS is a private license. Public Use is prohibited, and
-no license is granted to the public. Except for the review access permitted
-by Section 2.3, the Non-Commercial Use of Binary Distribution Files
-permitted by Section 3.7, a Permitted Fork, and any use expressly permitted
-by an applicable Derivative Protocol, only the Owner and Licensees may use
-the Work, and only within the scope of a valid UAL. The public availability
-of the Work on a hosting service does not make the Work open source, public
-domain, or licensed for public use.
+2.1 Limited Open-Source Grant. OIHS is a limited open-source license.
+Subject to this License and any applicable Derivative Protocol, the Owner
+grants the public a worldwide, non-exclusive, royalty-free license (the
+"Limited Open-Source Rights") to:
+(a) use, run, install, and deploy the Code for Non-Commercial Use;
+(b) copy the Code and create Modifications of the Code for Non-Commercial
+Use, subject to Section 3.5;
+(c) use, copy, and display Documentation and Data for Non-Commercial Use;
+(d) exercise a Permitted Fork; and
+(e) exercise any other right expressly granted by this License or an
+applicable Derivative Protocol.
+The Limited Open-Source Rights are conditioned on Your compliance with this
+License, including the attribution requirements in Sections 3.3 and 4.4. No
+Commercial Use, Redistribution, or other use is granted except as expressly
+provided in this License, an applicable Derivative Protocol, or a written
+UAL. All rights not expressly granted are reserved by the Owner.
 
 2.2 Acceptance by Actual Use.
 
@@ -185,37 +193,32 @@ whether or not You sign a copy, click a button, or otherwise manifest
 assent. If You do not accept these terms, You must not engage in actual
 use.
 
-2.3 Limited Review Access. The Owner may make the Work available for
-viewing, review, and reference. You may view, review, and reference the Work
-without accepting this License, solely in order to: (a) understand the Work;
-(b) evaluate whether to seek a UAL; and (c) to the extent an applicable
-Derivative Protocol so permits, exercise the review rights that Protocol
-expressly allows (for example, evaluating Binary Distribution Files under
-OIHS-DUMFC). This Section grants no right to copy the Work except as
-strictly necessary for such viewing, and no right to modify, distribute, or
-use the Work in any product, service, or Derivative Work. Any use beyond
-this review access is an act of actual use under Section 2.2(b) and,
-except as permitted by Section 3.7 or an applicable Derivative Protocol,
-requires a UAL under Section 2.4.
+2.3 Limited Review Access. You may view, review, and reference the Work
+without accepting this License, solely to understand the Work and to
+evaluate whether to use it or to seek a UAL. This Section grants no right to
+copy the Work except as strictly necessary for such viewing, and no right to
+modify, distribute, or use the Work in any product, service, or Derivative
+Work. This Section is subject to any limitation in an applicable Derivative
+Protocol. Other uses are governed by Section 2.1 and, where applicable,
+Section 2.4.
 
-2.4 UAL Required. Except for the Non-Commercial Use of Binary Distribution
-Files permitted by Section 3.7, and except as expressly permitted by an
-applicable Derivative Protocol, any use of the Work beyond the limited
-review access in Section 2.3 requires a valid written UAL. No right to use
-the Work arises from access, viewing, review, reference, a Permitted Fork,
-or any other act. Any purported use without a UAL, without the permission
-of an applicable Derivative Protocol, and without Section 3.7, is
-unauthorized and prohibited.
+2.4 UAL for Additional Rights. Rights not expressly granted by this License
+or an applicable Derivative Protocol — including Commercial Use,
+Redistribution, modification of Documentation or Data, and any other use not
+expressly granted — may be exercised only under a valid written UAL issued
+by the Owner, unless an applicable Derivative Protocol expressly permits
+them. A UAL grants additional rights; it does not limit the rights granted by
+this License unless it expressly so states under Section 2.6.
 
-2.5 UAL Requirements. A UAL must be issued by the Owner in writing and must
-specify: (a) the identity of the Licensee; (b) the Work, and the portions of
-it, covered by the UAL; (c) the permitted uses; (d) whether Commercial Use
-is permitted; (e) which protocol governs each portion of the licensed
-material — OIHS itself or a designated Derivative Protocol — and whether use
-of that portion is permitted at all; (f) whether the Licensee may produce
-Derivative Licenses and, if so, under what conditions and limits; (g) the
-term and territory; and (h) any other conditions. A UAL that omits clause
-(e) or clause (f) is invalid.
+2.5 UAL Requirements. A UAL is an optional supplemental written license issued
+by the Owner. It must specify: (a) the identity of the Licensee; (b) the Work,
+and the portions of it, covered by the UAL; (c) the additional uses and rights
+granted; (d) whether Commercial Use is permitted; (e) which protocol governs
+each portion of the licensed material — OIHS itself or a designated
+Derivative Protocol; (f) whether the Licensee may produce Derivative Licenses
+and, if so, under what conditions and limits; (g) the term and territory;
+and (h) any other conditions. A UAL that omits clause (e) or clause (f) is
+invalid.
 
 2.6 Effect of UAL. A UAL grants only the rights expressly stated in it. A
 UAL may waive or modify a provision of this License only if it expressly
@@ -231,26 +234,24 @@ reserved by the Owner.
 
 3. CODE TERMS
 
-3.1 Use Only Under UAL. Except for the Non-Commercial Use of Binary
-Distribution Files permitted by Section 3.7, and except as expressly
-permitted by an applicable Derivative Protocol, Code may be used only by a
-Licensee, and only within the scope of a valid UAL. No other person may use,
-copy, modify, distribute, or commercially exploit the Code.
+3.1 Non-Commercial Rights in Code. Subject to this License and any applicable
+Derivative Protocol, You may use, run, install, deploy, copy, and modify the
+Code for Non-Commercial Use. You may not use the Code for Commercial Use or
+Redistribute the Code except as expressly permitted by a UAL.
 
 3.2 No Redistribution; Permitted Forks. Except as expressly permitted by a
 UAL, no person may Redistribute the Code, any copy of the Code, any
 Modification of the Code, or any Derivative Work, in whole or in part,
 whether in source or object form, whether alone or as part of another work,
 and whether for free or for a fee. A Permitted Fork is allowed and is not
-Redistribution. This Section authorizes no use of the Code beyond the
-review access permitted by Section 2.3, the Binary Distribution File use
-permitted by Section 3.7, and the rights granted by a UAL or an applicable
-Derivative Protocol.
+Redistribution. This Section does not limit the Non-Commercial Use granted
+by Section 2.1 or any right expressly granted by a UAL or an applicable
+Derivative Protocol, except as to Redistribution.
 
-3.3 Attribution and Citation. To the extent Code is used or referenced under
-a UAL, the Licensee must retain the Attribution Notice and must identify
-(a) the name of the Work and its original source; (b) the Owner,
-"HiBer2007"; and (c) this License and its version. The Licensee must not
+3.3 Attribution and Citation. To the extent Code is used, copied, modified,
+or referenced under this License, You must retain the Attribution Notice and
+must identify (a) the name of the Work and its original source; (b) the
+Owner, "HiBer2007"; and (c) this License and its version. You must not
 remove, obscure, or alter any copyright, license, or attribution notice.
 Any permitted quotation or citation of the Code must include the Attribution
 Notice in a manner reasonable to the medium. This Section is subject to any
@@ -262,35 +263,36 @@ expressly permits it. Commercial Use of a Binary Distribution File is
 governed by Section 3.7. Absent such express permission, no Commercial Use
 is permitted.
 
-3.5 Modifications. Modifications of the Code are permitted only as expressly
-permitted by a UAL, as a Contribution prepared under Section 5.3(c), or as a
-Contribution accepted by the Repository Owner under Section 5.3. Ownership
-of Modifications is governed by Section 5.2.
+3.5 Modifications. Subject to this License and any applicable Derivative
+Protocol, You may create, use, and reproduce Modifications of the Code and
+other Derivative Works of the Code for Non-Commercial Use. You may not
+Redistribute them except as expressly permitted by a UAL or as a Contribution
+under Section 5.3. Ownership of Modifications is governed by Section 5.2.
 
-3.6 Patent License. No patent license is granted to the public. To the
-extent a UAL grants rights to use the Code, the Owner grants the Licensee a
-non-exclusive, worldwide, royalty-free patent license to make, use, and
-modify the Code, solely to the extent necessary to exercise the rights
-expressly granted by that UAL and solely for its term. This patent license
-does not extend to any use outside the UAL. If the Licensee, or an entity
-controlling or controlled by the Licensee, initiates patent litigation
-against the Owner alleging that the Work, as distributed by the Owner,
-infringes a patent, the patent license granted under this Section terminates
-immediately for that Licensee. This Section does not apply to: (a) a
-counterclaim responding to a claim initiated against the Licensee; (b)
-participation in litigation that the Licensee did not initiate, including
-participation compelled by law or by legal process; or (c) patent disputes
-unrelated to the Work.
+3.6 Patent License. To the extent the Owner owns or controls patent rights
+that are necessarily infringed by the exercise of rights expressly granted
+to You in the Code by this License or a UAL, the Owner grants You a
+non-exclusive, worldwide, royalty-free patent license to make, have made,
+use, copy, modify, and otherwise exercise those rights in the Code, solely to
+the extent necessary to exercise the rights expressly granted by this
+License or that UAL and for the term of that grant. This patent license does
+not extend to any use outside this License or that UAL. If You, or an entity
+controlling or controlled by You, initiates patent litigation against the
+Owner alleging that the Work, as distributed by the Owner, infringes a
+patent, the patent license granted to You under this Section terminates
+immediately. This Section does not apply to: (a) a counterclaim responding
+to a claim initiated against You; (b) participation in litigation that You
+did not initiate, including participation compelled by law or by legal
+process; or (c) patent disputes unrelated to the Work.
 
 3.7 Binary Distribution Files.
 
-(a) Non-Commercial Use Without UAL. Notwithstanding Sections 2.1, 2.4, 3.1,
-and 3.4, You may use, run, install, and deploy Binary Distribution Files
-without obtaining a UAL, for Non-Commercial Use only, subject to the
-restrictions in this Section. Running, installing, or deploying a Binary
-Distribution File is an act of actual use and constitutes acceptance under
-Section 2.2(b). You may make backup copies of a Binary Distribution File
-solely for such Non-Commercial Use.
+(a) Non-Commercial Use Without UAL. You may use, run, install, deploy, and
+make backup copies of Binary Distribution Files without obtaining a UAL, for
+Non-Commercial Use only, subject to the restrictions in this Section.
+Running, installing, or deploying a Binary Distribution File is an act of
+actual use and constitutes acceptance under Section 2.2(b). Backup copies may
+be made solely for such Non-Commercial Use.
 
 (b) Commercial Use Requires a UAL. Commercial Use of a Binary Distribution
 File — including integrating it into, or providing functionality to third
@@ -320,18 +322,19 @@ maintenance, or update obligation. See Section 6.11.
 
 4. DOCUMENTATION AND DATA TERMS
 
-4.1 Use Only Under UAL. Except as expressly permitted by an applicable
-Derivative Protocol, Documentation and Data may be used only by a Licensee,
-and only within the scope of a valid UAL. No other person may use, copy,
-modify, distribute, or commercially exploit Documentation or Data.
+4.1 Non-Commercial Rights in Documentation and Data. Subject to this License
+and any applicable Derivative Protocol, You may use, copy, and display
+Documentation and Data for Non-Commercial Use. You may not modify or
+Redistribute Documentation or Data except as expressly permitted by a UAL or
+Section 5.3.
 
 4.2 No Redistribution; Permitted Forks. Except as expressly permitted by a
 UAL, no person may Redistribute the Documentation or Data, any copy of
 either, or any substantial portion of either, in whole or in part, whether
 for free or for a fee. A Permitted Fork is allowed and is not
-Redistribution. This Section authorizes no use beyond the review access
-permitted by Section 2.3 or the rights granted by a UAL or an applicable
-Derivative Protocol.
+Redistribution. This Section does not limit the Non-Commercial Use granted
+by Section 2.1 or any right expressly granted by a UAL or an applicable
+Derivative Protocol, except as to Redistribution.
 
 4.3 No Derivative Works. Except as expressly permitted by a UAL, as a
 Contribution prepared under Section 5.3(c), or as a Contribution accepted
@@ -339,10 +342,10 @@ by the Repository Owner under Section 5.3, You must not modify, adapt,
 translate, rearrange, or otherwise create any Derivative Work based on the
 Documentation or Data.
 
-4.4 Attribution and Citation. To the extent Documentation or Data is used
-or referenced under a UAL, the Licensee must retain the Attribution Notice
-and must identify (a) the name of the Work and its original source; (b) the
-Owner, "HiBer2007"; and (c) this License and its version. The Licensee must
+4.4 Attribution and Citation. To the extent Documentation or Data is used,
+copied, or referenced under this License, You must retain the Attribution
+Notice and must identify (a) the name of the Work and its original source;
+(b) the Owner, "HiBer2007"; and (c) this License and its version. You must
 not remove, obscure, or alter any copyright, license, or attribution notice.
 Any permitted quotation or citation of Documentation or Data must include
 the Attribution Notice in a manner reasonable to the medium.
@@ -382,15 +385,15 @@ unmodified portion of the Work, remains owned by the Owner and governed by
 OIHS and by any applicable Derivative Protocol.
 
 (d) Limits. Because a Modification may be a Derivative Work of the Work,
-Your right to create, use, or distribute a Modification remains subject to
-this License, to every applicable Derivative Protocol, and to Your UAL.
-Nothing in this Section authorizes any use of the pre-existing Work without
-a UAL or other express permission under this License.
+Your right to create, use, or Redistribute a Modification remains subject to
+this License, to every applicable Derivative Protocol, and to any applicable
+UAL. Nothing in this Section grants any right not expressly provided by this
+License, an applicable Derivative Protocol, or a UAL.
 
 5.3 Contributions; OIHS-CLA.
 
 (a) Contributions are governed by the OIHS Contributor License Agreement
-("OIHS-CLA", Version 1.2 or later), a separate agreement issued by the Owner.
+("OIHS-CLA", Version 1.3 or later), a separate agreement issued by the Owner.
 No Contribution may be submitted or accepted unless
 the Contributor has accepted the OIHS-CLA. The ownership and licensing of
 Contributions are governed by the OIHS-CLA; nothing in this License grants
@@ -419,10 +422,12 @@ purposes of this Section and bears sole responsibility for the review and
 confirmation. The Repository Owner may refuse any Modification that has
 not been so reviewed and confirmed.
 
-5.5 No Public Use of Modifications. No Modification may be used or
-distributed except as permitted by this License, an applicable Derivative
-Protocol, and a UAL. This Section does not limit the submission of a
-Contribution to the Repository Owner under Section 5.3.
+5.5 Use of Modifications. Subject to this License and any applicable
+Derivative Protocol, You may use and reproduce Modifications of the Code for
+Non-Commercial Use. You may not Redistribute a Modification except as
+expressly permitted by a UAL or as a Contribution under Section 5.3. This
+Section does not limit the submission of a Contribution to the Repository
+Owner under Section 5.3.
 
 5.6 Derivative Protocols and Derivative Licenses. OIHS-DUMFC is a Derivative
 Protocol of OIHS, and the Owner may designate additional Derivative
@@ -465,7 +470,7 @@ of the notice.
 
 (b) Immediate Termination. The following breaches are material and
 incurable, and all rights granted to You terminate immediately upon their
-occurrence: (i) any Public Use or Redistribution beyond the rights granted
+occurrence: (i) any use or Redistribution beyond the rights granted
 by this License, an applicable Derivative Protocol, or a UAL; (ii) any
 Commercial Use without the required permission; (iii) any event described
 in Section 3.6 or 3.7(d) terminating the patent license; and (iv) any
@@ -519,7 +524,7 @@ instrument signed by the Owner. No terms proposed by You apply unless
 agreed in writing by the Owner.
 
 6.8 Relationship to LGPLv3 and CC BY-NC-ND 3.0. OIHS is an independent
-license. Its Code terms borrow structure from the GNU Lesser General Public
+limited open-source license. Its Code terms borrow structure from the GNU Lesser General Public
 License version 3 (LGPLv3), and its Documentation terms borrow structure
 from the Creative Commons Attribution-NonCommercial-NoDerivatives 3.0
 Unported license (CC BY-NC-ND 3.0). OIHS is not LGPLv3 and is not
@@ -538,8 +543,8 @@ translation is provided for convenience only.
 6.10 License Versions. The version of this License stated in the Work
 applies to that Work. The Owner may publish new versions of this License,
 but a new version does not apply retroactively to a Work unless that Work
-expressly states that it is licensed under the new version. This License
-is not an OSI-approved open-source license.
+expressly states that it is licensed under the new version. This License is
+a limited open-source license.
 
 6.11 Bug Reports and Support. The Owner may accept bug reports through the
 project's issue tracker or other channels, and may, in its sole discretion,
@@ -587,37 +592,34 @@ versions of the Work published after the change.
 Code notice:
 
 Copyright (C) 2026 HiBer2007.
-All rights reserved.
-This file is part of <PROJECT> and is governed by the
-OH IT'S HiBer'S SHIT Private License (OIHS), Version 1.2.
-No public use is granted. Officially distributed binaries may be used
-for non-commercial purposes only; all other use requires a written
-OIHS-UAL.
-See this License and the applicable UAL.
-SPDX-License-Identifier: LicenseRef-OIHS-1.2
+This file is part of <PROJECT> and is licensed under the
+OH IT'S HiBer'S SHIT Limited Open-Source License (OIHS), Version 1.3.
+Non-Commercial Use is granted under the License. Commercial Use,
+Redistribution, and other uses not granted by the License require a written
+OIHS-UAL. See this License and the applicable UAL.
+SPDX-License-Identifier: LicenseRef-OIHS-1.3
 
 Documentation and Data notice:
 
 Copyright (C) 2026 HiBer2007.
-All rights reserved.
-This material is part of <PROJECT> and is governed by the
-OH IT'S HiBer'S SHIT Private License (OIHS), Version 1.2.
-No public use is granted. Use requires a separate written OIHS-UAL.
+This material is part of <PROJECT> and is licensed under the
+OH IT'S HiBer'S SHIT Limited Open-Source License (OIHS), Version 1.3.
+Non-Commercial use, copying, and display are granted under the License.
+Modification, Redistribution, and Commercial Use require a written OIHS-UAL.
 See this License and the applicable UAL.
-SPDX-License-Identifier: LicenseRef-OIHS-1.2
+SPDX-License-Identifier: LicenseRef-OIHS-1.3
 
 OIHS-DUMFC Code notice (only for Code expressly designated as OIHS-DUMFC):
 
 Copyright (C) 2026 HiBer2007.
-All rights reserved.
 This file is part of <PROJECT> and is expressly designated as governed by
 OH IT'S HiBer'S SHIT - DON'T USE MY FUCKING CODE (OIHS-DUMFC),
-Version 1.2, a Derivative Protocol of OIHS Version 1.2.
+Version 1.3, a Limited Open-Source Derivative Protocol of OIHS Version 1.3.
 Review only. No citation, copying, modification, or use of this code
 is permitted, except for Contributions under OIHS-DUMFC Section 2.8.
 Officially distributed binaries may be used for non-commercial
 purposes only. See this License and the applicable UAL.
-SPDX-License-Identifier: LicenseRef-OIHS-DUMFC-1.2
+SPDX-License-Identifier: LicenseRef-OIHS-DUMFC-1.3
 
 For commercial or other licensing inquiries, contact the Owner through
 https://github.com/HiBer2007.
